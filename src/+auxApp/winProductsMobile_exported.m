@@ -435,6 +435,8 @@ classdef winProductsMobile_exported < matlab.apps.AppBase
 
             % Create CurrentFilterPanel
             app.CurrentFilterPanel = uipanel(app.GridLayout);
+            app.CurrentFilterPanel.AutoResizeChildren = 'off';
+            app.CurrentFilterPanel.BorderColor = [0.7882 0.851 0.9255];
             app.CurrentFilterPanel.Layout.Row = 3;
             app.CurrentFilterPanel.Layout.Column = 1;
 

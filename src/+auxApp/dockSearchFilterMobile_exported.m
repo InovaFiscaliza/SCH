@@ -680,6 +680,7 @@ classdef dockSearchFilterMobile_exported < matlab.apps.AppBase
             app.FreeTextRadioGroup = uibuttongroup(app.GridLayout);
             app.FreeTextRadioGroup.AutoResizeChildren = 'off';
             app.FreeTextRadioGroup.SelectionChangedFcn = createCallbackFcn(app, @onSearchModeChanged, true);
+            app.FreeTextRadioGroup.BorderColor = [0.8353 0.8667 0.8824];
             app.FreeTextRadioGroup.BackgroundColor = [0.9686 0.9765 0.9804];
             app.FreeTextRadioGroup.Layout.Row = 5;
             app.FreeTextRadioGroup.Layout.Column = [1 4];
@@ -712,6 +713,7 @@ classdef dockSearchFilterMobile_exported < matlab.apps.AppBase
             % Create ColumnFilterPanel
             app.ColumnFilterPanel = uipanel(app.GridLayout);
             app.ColumnFilterPanel.AutoResizeChildren = 'off';
+            app.ColumnFilterPanel.BorderColor = [0.8353 0.8667 0.8824];
             app.ColumnFilterPanel.Layout.Row = 7;
             app.ColumnFilterPanel.Layout.Column = [1 4];
 
@@ -906,6 +908,8 @@ classdef dockSearchFilterMobile_exported < matlab.apps.AppBase
 
             % Create CurrentFilterPanel
             app.CurrentFilterPanel = uipanel(app.GridLayout);
+            app.CurrentFilterPanel.AutoResizeChildren = 'off';
+            app.CurrentFilterPanel.BorderColor = [0.7882 0.851 0.9255];
             app.CurrentFilterPanel.Layout.Row = 1;
             app.CurrentFilterPanel.Layout.Column = [1 4];
 

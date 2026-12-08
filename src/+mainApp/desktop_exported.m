@@ -2339,6 +2339,7 @@ classdef desktop_exported < matlab.apps.AppBase
 
             % Create Tab4_Config
             app.Tab4_Config = uitab(app.TabGroup);
+            app.Tab4_Config.AutoResizeChildren = 'off';
 
             % Create NavBar
             app.NavBar = uigridlayout(app.GridLayout);
